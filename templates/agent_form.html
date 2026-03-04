@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Service Request Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+            max-width: 500px;
+            margin: auto;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 15px;
+            width: 100%;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Request Service</h2>
+    <form method="POST">
+        <input type="text" name="agent_name" placeholder="Your Name (Agent)" required>
+        <input type="text" name="client_name" placeholder="Client Name" required>
+        <select name="service">
+            <option value="Inspection">Inspection</option>
+            <option value="Consultation">Consultation</option>
+            <option value="Repair">Repair</option>
+        </select>
+        <input type="datetime-local" name="date_time" required>
+        <textarea name="notes" placeholder="Additional details..."></textarea>
+        <button type="submit">Send to Dad</button>
+    </form>
+</body>
+
+</html>
